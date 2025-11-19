@@ -1,0 +1,5 @@
+name=input("Enter your name:   ")
+print(name)
+print(name[::-1])
+print(name.lower())
+print("Characters:", len(name))
